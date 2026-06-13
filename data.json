@@ -1,0 +1,436 @@
+[
+  {
+    "title": "Beyond Earth",
+    "thumbnail": {
+      "regular": {
+        "small": "https://picsum.photos/seed/beyond-earth/240/150",
+        "medium": "https://picsum.photos/seed/beyond-earth/320/200",
+        "large": "https://picsum.photos/seed/beyond-earth/420/260"
+      }
+    },
+    "year": 2019,
+    "category": "Movie",
+    "rating": "PG",
+    "isBookmarked": false,
+    "isTrending": true
+  },
+  {
+    "title": "Bottom Gear",
+    "thumbnail": {
+      "regular": {
+        "small": "https://picsum.photos/seed/bottom-gear/240/150",
+        "medium": "https://picsum.photos/seed/bottom-gear/320/200",
+        "large": "https://picsum.photos/seed/bottom-gear/420/260"
+      }
+    },
+    "year": 2021,
+    "category": "Movie",
+    "rating": "PG",
+    "isBookmarked": false,
+    "isTrending": true
+  },
+  {
+    "title": "Undiscovered Cities",
+    "thumbnail": {
+      "regular": {
+        "small": "https://picsum.photos/seed/undiscovered-cities/240/150",
+        "medium": "https://picsum.photos/seed/undiscovered-cities/320/200",
+        "large": "https://picsum.photos/seed/undiscovered-cities/420/260"
+      }
+    },
+    "year": 2019,
+    "category": "TV Series",
+    "rating": "E",
+    "isBookmarked": false,
+    "isTrending": true
+  },
+  {
+    "title": "1998",
+    "thumbnail": {
+      "regular": {
+        "small": "https://picsum.photos/seed/1998/240/150",
+        "medium": "https://picsum.photos/seed/1998/320/200",
+        "large": "https://picsum.photos/seed/1998/420/260"
+      }
+    },
+    "year": 2021,
+    "category": "Movie",
+    "rating": "18+",
+    "isBookmarked": false,
+    "isTrending": true
+  },
+  {
+    "title": "Dark Side of the Moon",
+    "thumbnail": {
+      "regular": {
+        "small": "https://picsum.photos/seed/dark-side-of-the-moon/240/150",
+        "medium": "https://picsum.photos/seed/dark-side-of-the-moon/320/200",
+        "large": "https://picsum.photos/seed/dark-side-of-the-moon/420/260"
+      }
+    },
+    "year": 2018,
+    "category": "TV Series",
+    "rating": "PG",
+    "isBookmarked": false,
+    "isTrending": true
+  },
+  {
+    "title": "The Great Lands",
+    "thumbnail": {
+      "regular": {
+        "small": "https://picsum.photos/seed/the-great-lands/240/150",
+        "medium": "https://picsum.photos/seed/the-great-lands/320/200",
+        "large": "https://picsum.photos/seed/the-great-lands/420/260"
+      }
+    },
+    "year": 2019,
+    "category": "Movie",
+    "rating": "E",
+    "isTrending": false
+  },
+  {
+    "title": "The Diary",
+    "thumbnail": {
+      "regular": {
+        "small": "https://picsum.photos/seed/the-diary/240/150",
+        "medium": "https://picsum.photos/seed/the-diary/320/200",
+        "large": "https://picsum.photos/seed/the-diary/420/260"
+      }
+    },
+    "year": 2019,
+    "category": "TV Series",
+    "rating": "PG",
+    "isBookmarked": false,
+    "isTrending": false
+  },
+  {
+    "title": "Earth's Untouched",
+    "thumbnail": {
+      "regular": {
+        "small": "https://picsum.photos/seed/earths-untouched/240/150",
+        "medium": "https://picsum.photos/seed/earths-untouched/320/200",
+        "large": "https://picsum.photos/seed/earths-untouched/420/260"
+      }
+    },
+    "year": 2017,
+    "category": "Movie",
+    "rating": "18+",
+    "isBookmarked": false,
+    "isTrending": false
+  },
+  {
+    "title": "No Land Beyond",
+    "thumbnail": {
+      "regular": {
+        "small": "https://picsum.photos/seed/no-land-beyond/240/150",
+        "medium": "https://picsum.photos/seed/no-land-beyond/320/200",
+        "large": "https://picsum.photos/seed/no-land-beyond/420/260"
+      }
+    },
+    "year": 2019,
+    "category": "Movie",
+    "rating": "E",
+    "isBookmarked": false,
+    "isTrending": false
+  },
+  {
+    "title": "During the Hunt",
+    "thumbnail": {
+      "regular": {
+        "small": "https://picsum.photos/seed/during-the-hunt/240/150",
+        "medium": "https://picsum.photos/seed/during-the-hunt/320/200",
+        "large": "https://picsum.photos/seed/during-the-hunt/420/260"
+      }
+    },
+    "year": 2016,
+    "category": "TV Series",
+    "rating": "PG",
+    "isBookmarked": false,
+    "isTrending": false
+  },
+  {
+    "title": "Autosport the Series",
+    "thumbnail": {
+      "regular": {
+        "small": "https://picsum.photos/seed/autosport-the-series/240/150",
+        "medium": "https://picsum.photos/seed/autosport-the-series/320/200",
+        "large": "https://picsum.photos/seed/autosport-the-series/420/260"
+      }
+    },
+    "year": 2016,
+    "category": "TV Series",
+    "rating": "18+",
+    "isBookmarked": false,
+    "isTrending": false
+  },
+  {
+    "title": "Same Answer II",
+    "thumbnail": {
+      "regular": {
+        "small": "https://picsum.photos/seed/same-answer-2/240/150",
+        "medium": "https://picsum.photos/seed/same-answer-2/320/200",
+        "large": "https://picsum.photos/seed/same-answer-2/420/260"
+      }
+    },
+    "year": 2017,
+    "category": "Movie",
+    "rating": "E",
+    "isBookmarked": false,
+    "isTrending": false
+  },
+  {
+    "title": "Below Echo",
+    "thumbnail": {
+      "regular": {
+        "small": "https://picsum.photos/seed/below-echo/240/150",
+        "medium": "https://picsum.photos/seed/below-echo/320/200",
+        "large": "https://picsum.photos/seed/below-echo/420/260"
+      }
+    },
+    "year": 2016,
+    "category": "TV Series",
+    "rating": "PG",
+    "isBookmarked": false,
+    "isTrending": false
+  },
+  {
+    "title": "The Rockies",
+    "thumbnail": {
+      "regular": {
+        "small": "https://picsum.photos/seed/the-rockies/240/150",
+        "medium": "https://picsum.photos/seed/the-rockies/320/200",
+        "large": "https://picsum.photos/seed/the-rockies/420/260"
+      }
+    },
+    "year": 2015,
+    "category": "TV Series",
+    "rating": "E",
+    "isBookmarked": false,
+    "isTrending": false
+  },
+  {
+    "title": "Relentless",
+    "thumbnail": {
+      "regular": {
+        "small": "https://picsum.photos/seed/relentless/240/150",
+        "medium": "https://picsum.photos/seed/relentless/320/200",
+        "large": "https://picsum.photos/seed/relentless/420/260"
+      }
+    },
+    "year": 2017,
+    "category": "Movie",
+    "rating": "PG",
+    "isBookmarked": false,
+    "isTrending": false
+  },
+  {
+    "title": "Community of Ours",
+    "thumbnail": {
+      "regular": {
+        "small": "https://picsum.photos/seed/community-of-ours/240/150",
+        "medium": "https://picsum.photos/seed/community-of-ours/320/200",
+        "large": "https://picsum.photos/seed/community-of-ours/420/260"
+      }
+    },
+    "year": 2018,
+    "category": "TV Series",
+    "rating": "18+",
+    "isBookmarked": false,
+    "isTrending": false
+  },
+  {
+    "title": "Van Life",
+    "thumbnail": {
+      "regular": {
+        "small": "https://picsum.photos/seed/van-life/240/150",
+        "medium": "https://picsum.photos/seed/van-life/320/200",
+        "large": "https://picsum.photos/seed/van-life/420/260"
+      }
+    },
+    "year": 2015,
+    "category": "Movie",
+    "rating": "PG",
+    "isBookmarked": false,
+    "isTrending": false
+  },
+  {
+    "title": "The Heiress",
+    "thumbnail": {
+      "regular": {
+        "small": "https://picsum.photos/seed/the-heiress/240/150",
+        "medium": "https://picsum.photos/seed/the-heiress/320/200",
+        "large": "https://picsum.photos/seed/the-heiress/420/260"
+      }
+    },
+    "year": 2021,
+    "category": "Movie",
+    "rating": "PG",
+    "isBookmarked": false,
+    "isTrending": false
+  },
+  {
+    "title": "Off the Track",
+    "thumbnail": {
+      "regular": {
+        "small": "https://picsum.photos/seed/off-the-track/240/150",
+        "medium": "https://picsum.photos/seed/off-the-track/320/200",
+        "large": "https://picsum.photos/seed/off-the-track/420/260"
+      }
+    },
+    "year": 2017,
+    "category": "Movie",
+    "rating": "18+",
+    "isBookmarked": false,
+    "isTrending": false
+  },
+  {
+    "title": "Whispering Hill",
+    "thumbnail": {
+      "regular": {
+        "small": "https://picsum.photos/seed/whispering-hill/240/150",
+        "medium": "https://picsum.photos/seed/whispering-hill/320/200",
+        "large": "https://picsum.photos/seed/whispering-hill/420/260"
+      }
+    },
+    "year": 2017,
+    "category": "Movie",
+    "rating": "E",
+    "isBookmarked": false,
+    "isTrending": false
+  },
+  {
+    "title": "112",
+    "thumbnail": {
+      "regular": {
+        "small": "https://picsum.photos/seed/112/240/150",
+        "medium": "https://picsum.photos/seed/112/320/200",
+        "large": "https://picsum.photos/seed/112/420/260"
+      }
+    },
+    "year": 2013,
+    "category": "TV Series",
+    "rating": "PG",
+    "isBookmarked": false,
+    "isTrending": false
+  },
+  {
+    "title": "Lone Heart",
+    "thumbnail": {
+      "regular": {
+        "small": "https://picsum.photos/seed/lone-heart/240/150",
+        "medium": "https://picsum.photos/seed/lone-heart/320/200",
+        "large": "https://picsum.photos/seed/lone-heart/420/260"
+      }
+    },
+    "year": 2017,
+    "category": "Movie",
+    "rating": "E",
+    "isBookmarked": false,
+    "isTrending": false
+  },
+  {
+    "title": "Production Line",
+    "thumbnail": {
+      "regular": {
+        "small": "https://picsum.photos/seed/production-line/240/150",
+        "medium": "https://picsum.photos/seed/production-line/320/200",
+        "large": "https://picsum.photos/seed/production-line/420/260"
+      }
+    },
+    "year": 2018,
+    "category": "TV Series",
+    "rating": "PG",
+    "isBookmarked": false,
+    "isTrending": false
+  },
+  {
+    "title": "Dogs",
+    "thumbnail": {
+      "regular": {
+        "small": "https://picsum.photos/seed/dogs/240/150",
+        "medium": "https://picsum.photos/seed/dogs/320/200",
+        "large": "https://picsum.photos/seed/dogs/420/260"
+      }
+    },
+    "year": 2016,
+    "category": "TV Series",
+    "rating": "E",
+    "isBookmarked": false,
+    "isTrending": false
+  },
+  {
+    "title": "Asia in 24 Days",
+    "thumbnail": {
+      "regular": {
+        "small": "https://picsum.photos/seed/asia-in-24-days/240/150",
+        "medium": "https://picsum.photos/seed/asia-in-24-days/320/200",
+        "large": "https://picsum.photos/seed/asia-in-24-days/420/260"
+      }
+    },
+    "year": 2020,
+    "category": "TV Series",
+    "rating": "PG",
+    "isBookmarked": false,
+    "isTrending": false
+  },
+  {
+    "title": "The Tasty Tour",
+    "thumbnail": {
+      "regular": {
+        "small": "https://picsum.photos/seed/the-tasty-tour/240/150",
+        "medium": "https://picsum.photos/seed/the-tasty-tour/320/200",
+        "large": "https://picsum.photos/seed/the-tasty-tour/420/260"
+      }
+    },
+    "year": 2016,
+    "category": "TV Series",
+    "rating": "PG",
+    "isBookmarked": false,
+    "isTrending": false
+  },
+  {
+    "title": "Darker",
+    "thumbnail": {
+      "regular": {
+        "small": "https://picsum.photos/seed/darker/240/150",
+        "medium": "https://picsum.photos/seed/darker/320/200",
+        "large": "https://picsum.photos/seed/darker/420/260"
+      }
+    },
+    "year": 2017,
+    "category": "Movie",
+    "rating": "18+",
+    "isBookmarked": false,
+    "isTrending": false
+  },
+  {
+    "title": "Unresolved Cases",
+    "thumbnail": {
+      "regular": {
+        "small": "https://picsum.photos/seed/unresolved-cases/240/150",
+        "medium": "https://picsum.photos/seed/unresolved-cases/320/200",
+        "large": "https://picsum.photos/seed/unresolved-cases/420/260"
+      }
+    },
+    "year": 2018,
+    "category": "TV Series",
+    "rating": "18+",
+    "isBookmarked": false,
+    "isTrending": false
+  },
+  {
+    "title": "Mission: Saturn",
+    "thumbnail": {
+      "regular": {
+        "small": "https://picsum.photos/seed/mission-saturn/240/150",
+        "medium": "https://picsum.photos/seed/mission-saturn/320/200",
+        "large": "https://picsum.photos/seed/mission-saturn/420/260"
+      }
+    },
+    "year": 2017,
+    "category": "Movie",
+    "rating": "PG",
+    "isBookmarked": false,
+    "isTrending": false
+  }
+]
